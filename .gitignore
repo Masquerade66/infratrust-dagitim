@@ -1,0 +1,3 @@
+# Exe yalnız GitHub Release'e yüklenir; depoya girmez
+*.exe
+*.sha256
